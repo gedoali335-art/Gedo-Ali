@@ -11,8 +11,102 @@
     whatsapp: '201000837504',
     // رابط خلفية حجز المواعيد (Google Apps Script Web App) — انظر دليل النشر، الخطوة 3.
     // اتركه فارغًا ليعمل الموقع بدون حجز إلكتروني.
-    bookingApi: 'https://script.google.com/macros/s/AKfycby95RwfSVnRHqqhd5YhSiLiP7-PscE4Bf2X923Ud5aAMaly696e8Nt8FWnvQIjzCSo/exec'
+    bookingApi: 'https://script.google.com/macros/s/AKfycby95RwfSVnRHqqhd5YhSiLiP7-PscE4Bf2X923Ud5aAMaly696e8Nt8FWnvQIjzCSo/exec',
+    // نموذج Google Form: نسخة إضافية من كل استمارة تُرسَل تلقائيًا (اسم السؤال ← رقم الخانة)
+    gform: {
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSdbLg-efmb-ELE1nIeHZ7nXKqpm3-e217mCf97bG_bQRHS2Uw/formResponse',
+      map: {
+        "الطفل | كود الطفل": "444795212",
+        "الطفل | الاسم": "1155595807",
+        "الطفل | تاريخ الميلاد": "1603210591",
+        "الطفل | السن حتى تاريخ ملء البيانات": "414688205",
+        "الطفل | العنوان": "794757267",
+        "الطفل | عدد الأخوات": "182515842",
+        "الطفل | عدد أفراد الأسرة": "2109617828",
+        "الطفل | القسم المطلوب": "1183464193",
+        "الطفل | نظام الاشتراك": "1512693018",
+        "الطفل | الفترة": "516717246",
+        "الأب | الاسم": "1558670112",
+        "الأب | السن": "605295678",
+        "الأب | المؤهل الدراسي": "287962059",
+        "الأب | الوظيفة": "1628643091",
+        "الأب | الهاتف": "1570099919",
+        "الأم | الاسم": "590125830",
+        "الأم | السن": "198393784",
+        "الأم | المؤهل الدراسي": "262789641",
+        "الأم | الوظيفة": "2023517146",
+        "الأم | الهاتف": "1601262251",
+        "الأمان | توصيل الطفل بمعرفة": "545192043",
+        "الأمان | منطقة الباص": "1670028559",
+        "الأمان | المستلم 1 - الاسم": "385303875",
+        "الأمان | المستلم 1 - صلة القرابة": "1546510326",
+        "الأمان | المستلم 2 - الاسم": "678214836",
+        "الأمان | المستلم 2 - صلة القرابة": "293707567",
+        "الأمان | المستلم 3 - الاسم": "374165137",
+        "الأمان | المستلم 3 - صلة القرابة": "2087731728",
+        "الصحة | هل يعاني من أمراض": "12267437",
+        "الصحة | تفاصيل الأمراض": "512710834",
+        "الصحة | هل لديه حساسية": "1655275374",
+        "الصحة | تفاصيل الحساسية": "1695801227",
+        "الصحة | ملاحظات أخرى": "577797868",
+        "الحمل | عمر الأم عند الولادة": "879851133",
+        "الحمل | عمر الأب حينها": "1392916097",
+        "الحمل | هل الحمل طبيعي": "1054715598",
+        "الحمل | مشاكل في الحمل": "30846758",
+        "الحمل | تفاصيل المشاكل": "1522944309",
+        "الحمل | أسماء الأدوية": "561521980",
+        "الحمل | الجانب النفسي للأم": "139538117",
+        "الولادة | مكان الولادة": "2024347163",
+        "الولادة | نوع الولادة": "233546570",
+        "الولادة | مشاكل أثناء الولادة": "415047238",
+        "الولادة | تفاصيل المشاكل": "1587021718",
+        "الولادة | الصرخة الأولى والتنفس": "1133679136",
+        "الولادة | لون الجسم بعد الولادة": "1378719820",
+        "الولادة | نقص الأكسجين": "1569223629",
+        "النمو | المناغاة": "1684019718",
+        "النمو | الحركة": "1985741748",
+        "النمو | الصفراء": "1705788576",
+        "النمو | التسنين": "1005326070",
+        "النمو | ارتفاع الحرارة": "888984490",
+        "النمو | المشي": "116905912",
+        "النمو | الكلام": "950219439",
+        "النمو | متى اكتُشفت الحاجة للمساعدة": "349761483",
+        "النمو | التدخل المبكر": "1566918318",
+        "النمو | تفاصيل التدخل المبكر": "1911206007",
+        "هامة | أمراض أو عمليات سابقة": "635280149",
+        "هامة | أدوية مستمرة": "259078124",
+        "هامة | نصائح الأطباء والتحويلات": "144816122",
+        "هامة | عوائق الطفل": "1003193103",
+        "هامة | حضانات سابقة": "2052851059",
+        "هامة | سبب عدم الاستمرار": "908260015",
+        "هامة | الهدف من الحضانة": "1403026645",
+        "الموعد | يوم المقابلة": "271894149",
+        "الموعد | الساعة": "8354863",
+        "تاريخ ملء البيانات (تاريخ احتساب السن)": "294149889"
+      }
+    }
   };
+
+  // نسخة من الاستمارة إلى قاعدة بيانات التطبيق (Supabase) — مفتاح عام يسمح بالإضافة فقط، ولا يؤثر على الموقع إن فشل
+  var SB = { url: 'https://jzxnraofrapewwjxkjns.supabase.co', key: 'sb_publishable_AsX5-HNWkA9hDYIRjwoqxg_FazIziel' };
+  function sendToApp(data) {
+    try {
+      fetch(SB.url + '/rest/v1/site_registrations', { method: 'POST', keepalive: true,
+        headers: { 'apikey': SB.key, 'Authorization': 'Bearer ' + SB.key, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify({ child_name: data['الطفل | الاسم'] || data['اسم الطفل'] || '', parent_phone: data['الأب | الهاتف'] || data['الأم | الهاتف'] || '', payload: data }) })['catch'](function () {});
+    } catch (e) {}
+  }
+
+  // يرسل نسخة من البيانات إلى نموذج Google بصمت (لا يؤثر على الموقع إن فشل)
+  function sendToGform(data) {
+    try {
+      var g = CONFIG.gform; if (!g || !g.url) return;
+      var body = new URLSearchParams();
+      Object.keys(g.map).forEach(function (k) { if (data[k]) body.append('entry.' + g.map[k], data[k]); });
+      fetch(g.url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString(), keepalive: true })['catch'](function () {});
+    } catch (e) {}
+  }
+
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -317,6 +411,13 @@
       v = String(v).trim(); if (v) data[key] = normDigits(v);
     });
     data['تاريخ ملء البيانات (تاريخ احتساب السن)'] = todayAr();
+    // بيانات المصدر: لمعرفة من أين سُجّلت الاستمارة (QR أو رابط أو فيسبوك) وأي نسخة من الصفحة استُخدمت
+    try {
+      data['مصدر | رابط الصفحة'] = location.href.slice(0, 200);
+      data['مصدر | جاء من'] = (document.referrer || 'مباشر / QR').slice(0, 200);
+      data['مصدر | الجهاز والمتصفح'] = String(navigator.userAgent || '').slice(0, 160);
+      data['مصدر | نسخة الصفحة'] = 'js-20261129';
+    } catch (e) {}
     var needBook = !!(API && bk.date && bk.time), slotTxt = '';
     if (needBook) {
       slotTxt = fmtDate(bk.date) + ' — الساعة ' + fmtTime(bk.time);
@@ -343,12 +444,24 @@
         (phone ? ' - للتواصل: ' + phone : '') + (extra || '');
       return 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(m);
     }
-    function sendFail(booked) {
+    function sendFail(booked, diag) {
       statusBox.className = 'status bad';
       statusBox.innerHTML = (booked ? '✅ تم حجز موعدكم: <b>' + slotTxt + '</b>.<br>⚠️ لكن تعذّر إرسال الاستمارة الكاملة الآن. أرسلوا بياناتكم الأساسية عبر واتساب أو أعيدوا المحاولة:'
         : '⚠️ تعذّر إرسال الاستمارة الآن (تأكد من الاتصال بالإنترنت وحاول مرة أخرى). يمكنكم أيضًا التواصل معنا مباشرة:') +
-        '<br><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="' + waLink(booked ? ' - موعد التقييم المحجوز: ' + slotTxt : '') + '">💬 أرسل البيانات الأساسية عبر واتساب</a>';
+        '<br><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="' + waLink(booked ? ' - موعد التقييم المحجوز: ' + slotTxt : '') + '">💬 أرسل البيانات الأساسية عبر واتساب</a>' +
+        (diag ? '<small style="display:block;margin-top:10px;opacity:.75;direction:ltr;text-align:left;font-weight:400;word-break:break-all">كود الخطأ: ' + escapeHtml(String(diag)) + '</small>' : '');
     }
+    function done() {
+      statusBox.className = 'status ok';
+      statusBox.innerHTML = '✅ تم استلام استمارة <b>' + escapeHtml(child) + '</b> بنجاح.' +
+        (needBook ? '<br>📅 موعد التقييم: <b>' + slotTxt + '</b> — نرجو الحضور مع الطفل في الموعد.' : ' سنتواصل معكم قريبًا لتحديد موعد التقييم.') +
+        '<br>شكرًا لثقتكم بجدو علي 💜';
+      form.reset(); updateCond(); calcAge();
+      bk = { date: null, time: null }; bd = null; updateSum();
+      steps.forEach(function (s) { s.classList.remove('on'); }); go(0);
+      statusBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    // بريد احتياطي عبر FormSubmit: يُستخدم فقط إن لم تُحفظ الاستمارة عبر الجدول
     function sendForm() {
       return fetch(CONFIG.endpoint, {
         method: 'POST',
@@ -357,14 +470,7 @@
       }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
           if (!res.ok || String(res.j.success) === 'false') throw new Error(res.j.message || 'failed');
-          statusBox.className = 'status ok';
-          statusBox.innerHTML = '✅ تم استلام استمارة <b>' + escapeHtml(child) + '</b> بنجاح.' +
-            (needBook ? '<br>📅 موعد التقييم: <b>' + slotTxt + '</b> — نرجو الحضور مع الطفل في الموعد.' : ' سنتواصل معكم قريبًا لتحديد موعد التقييم.') +
-            '<br>شكرًا لثقتكم بجدو علي 💜';
-          form.reset(); updateCond(); calcAge();
-          bk = { date: null, time: null }; bd = null; updateSum();
-          steps.forEach(function (s) { s.classList.remove('on'); }); go(0);
-          statusBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          done();
         });
     }
 
@@ -373,8 +479,15 @@
       : Promise.resolve({ ok: true });
     bookP.then(function (r) {
       if (!r.ok) { bookingError(r); loadSlots(true); unlock(); return; }
-      return sendForm().catch(function () { sendFail(needBook); }).then(unlock);
-    }).catch(function () { sendFail(false); unlock(); });
+      sendToApp(data);
+      sendToGform(data); // نسخة في نموذج Google (البريد والشيت كما هما)
+      // السكربت الجديد يحفظ الاستمارة في الجدول ويرسلها بالبريد بنفسه
+      if (needBook && typeof r.saved !== 'undefined') {
+        if (r.saved || r.mailed) done(); else sendFail(true, 'v=' + (r.v || '?') + ' saved=' + r.saved + ' mailed=' + r.mailed + ' ' + (r.err || ''));
+        unlock(); return;
+      }
+      return sendForm().catch(function (e) { sendFail(needBook, 'OLD-SCRIPT (no saved flag) + formsubmit: ' + (e && e.message)); }).then(unlock);
+    }).catch(function (e) { sendFail(false, 'net: ' + (e && e.message)); unlock(); });
   });
 
   function escapeHtml(s) { return s.replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
